@@ -26,7 +26,7 @@ package main
 
 import (
     "github.com/gin-gonic/gin"
-    "github.com/gagandeep/ginThrottler"
+    "github.com/gagan3221/GoThrottler"
 )
 
 func main() {
