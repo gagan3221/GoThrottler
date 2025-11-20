@@ -1,7 +1,7 @@
 package main
 
 import (
-	"github.com/gagandeep/ginThrottler"
+	"github.com/gagan3221/GoThrottler"
 	"github.com/gin-gonic/gin"
 )
 

@@ -1,4 +1,4 @@
-module github.com/gagandeep/ginThrottler
+module github.com/gagan3221/GoThrottler
 
 go 1.21
 
